@@ -1185,17 +1185,17 @@
     }
   ],
   "ga": {
-    "date": "2026-11-08",
+    "date": "2026-11-15",
     "window": "od startu kampaně (11. 6.)",
     "site": {
-      "sess": 124783,
-      "engRate": 44.6,
-      "conv": 1650,
-      "rev": 5053789
+      "sess": 132431,
+      "engRate": 43.7,
+      "conv": 1755,
+      "rev": 5344337
     },
     "campaign": {
-      "sess": 9535,
-      "engRate": 57.9,
+      "sess": 9537,
+      "engRate": 57.8,
       "conv": 6,
       "rev": 11598
     },
@@ -1234,7 +1234,7 @@
       },
       {
         "n": "Váš junior sní o motorkách? Řešení je v Praze",
-        "sess": 1712,
+        "sess": 1713,
         "engRate": 53.9,
         "conv": 1,
         "rev": 3900
