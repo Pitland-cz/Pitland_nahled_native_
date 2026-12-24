@@ -1,0 +1,39 @@
+name: Obnova čísel z GA4
+
+# Každou neděli večer (19:20 UTC = 20:20 zimního, 21:20 letního času) nebo ručně tlačítkem Run workflow.
+on:
+  schedule:
+    - cron: '20 19 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: ga4-refresh
+
+jobs:
+  obnova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Stáhnout čísla z GA4
+        env:
+          GA4_SA_KEY: ${{ secrets.GA4_SA_KEY }}
+        run: |
+          python3 -m venv /tmp/v
+          /tmp/v/bin/pip install -q google-analytics-data
+          /tmp/v/bin/python ga4_pull.py .
+      - name: Uložit a zveřejnit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data.json sklik-data.json
+          if git diff --cached --quiet; then echo 'Beze změny'; exit 0; fi
+          git commit -m "GA4 k $(TZ=Europe/Prague date +%-d.%-m.%Y)"
+          git pull --rebase -q origin main
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
