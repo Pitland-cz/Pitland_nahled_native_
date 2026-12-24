@@ -1042,60 +1042,18 @@
       "rev": 9707525
     },
     "campaign": {
-      "sess": 24655,
-      "engRate": 57.4,
-      "conv": 719,
-      "rev": 2064876
+      "sess": 2373,
+      "engRate": 73.5,
+      "conv": 66,
+      "rev": 195991
     },
     "cre": [
-      {
-        "n": "23965955950",
-        "sess": 7425,
-        "engRate": 74.3,
-        "conv": 438,
-        "rev": 1198404
-      },
-      {
-        "n": "(organic)",
-        "sess": 4483,
-        "engRate": 70.7,
-        "conv": 159,
-        "rev": 498145
-      },
-      {
-        "n": "26-08 [AI] Track Pack | 3 winners | purchase | 500/den",
-        "sess": 3129,
-        "engRate": 36.0,
-        "conv": 4,
-        "rev": 13840
-      },
-      {
-        "n": "JNO_Priprava_autoskola | purchase | 500/den",
-        "sess": 2805,
-        "engRate": 30.1,
-        "conv": 2,
-        "rev": 4350
-      },
       {
         "n": "VS | Brand",
         "sess": 982,
         "engRate": 80.9,
         "conv": 57,
         "rev": 166891
-      },
-      {
-        "n": "24273944536",
-        "sess": 951,
-        "engRate": 50.3,
-        "conv": 7,
-        "rev": 19500
-      },
-      {
-        "n": "24271696518",
-        "sess": 947,
-        "engRate": 27.5,
-        "conv": 0,
-        "rev": 0
       },
       {
         "n": "VS | Moto",
@@ -1105,27 +1063,6 @@
         "rev": 23700
       },
       {
-        "n": "24267440538",
-        "sess": 657,
-        "engRate": 48.6,
-        "conv": 2,
-        "rev": 3608
-      },
-      {
-        "n": "24268329116",
-        "sess": 469,
-        "engRate": 49.3,
-        "conv": 1,
-        "rev": 1950
-      },
-      {
-        "n": "24585334003",
-        "sess": 347,
-        "engRate": 70.0,
-        "conv": 32,
-        "rev": 109768
-      },
-      {
         "n": "VS | Motorky/jízdy",
         "sess": 304,
         "engRate": 88.8,
@@ -1133,51 +1070,9 @@
         "rev": 5400
       },
       {
-        "n": "(not set)",
-        "sess": 264,
-        "engRate": 46.2,
-        "conv": 6,
-        "rev": 13920
-      },
-      {
-        "n": "24574228728",
-        "sess": 234,
-        "engRate": 50.0,
-        "conv": 1,
-        "rev": 3450
-      },
-      {
-        "n": "24268329110",
-        "sess": 217,
-        "engRate": 25.3,
-        "conv": 1,
-        "rev": 1950
-      },
-      {
         "n": "RTG | Bannery",
         "sess": 214,
         "engRate": 38.8,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "24273944542",
-        "sess": 200,
-        "engRate": 52.5,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "24585334036",
-        "sess": 165,
-        "engRate": 38.8,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "24659975408",
-        "sess": 129,
-        "engRate": 40.3,
         "conv": 0,
         "rev": 0
       },
@@ -1189,163 +1084,9 @@
         "rev": 0
       },
       {
-        "n": "24273948361",
-        "sess": 91,
-        "engRate": 46.2,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "nabor-sam-09-2026",
-        "sess": 55,
-        "engRate": 18.2,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "(referral)",
-        "sess": 34,
-        "engRate": 23.5,
-        "conv": 0,
-        "rev": 0
-      },
-      {
         "n": "RTG | KR",
         "sess": 30,
         "engRate": 43.3,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "JNO_Priprava_autoskola+|+purchase+|+500/den",
-        "sess": 20,
-        "engRate": 50.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "03/25: TRACK PACK",
-        "sess": 11,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "intent_test_12_2026",
-        "sess": 10,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "03/24 Děti - Konverze",
-        "sess": 9,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "26-08+[AI]+Track+Pack+|+3+winners+|+purchase+|+500/den",
-        "sess": 9,
-        "engRate": 44.4,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "{{campaign.name}}",
-        "sess": 7,
-        "engRate": 71.4,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "prvni_zkusenost_video_obecne_lookalike",
-        "sess": 4,
-        "engRate": 50.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "JNO_Priprava_autoskola",
-        "sess": 2,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "add_to_cart_video_edukacni_pz_lookalike_apex",
-        "sess": 2,
-        "engRate": 50.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "03/25 Příprava na sezónu",
-        "sess": 1,
-        "engRate": 100.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "06/23 Bezpečnost - Konverze – ATC",
-        "sess": 1,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "24262935771",
-        "sess": 1,
-        "engRate": 100.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "26-08",
-        "sess": 1,
-        "engRate": 100.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "dg_remarketing_vanoce",
-        "sess": 1,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "mesta_CR_kupon_D_vanoce",
-        "sess": 1,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "prvni_zkusenost_video_lookalike",
-        "sess": 1,
-        "engRate": 100.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "prvni_zkusenost_video_zajmy",
-        "sess": 1,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "roadshow_rtg",
-        "sess": 1,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
-        "n": "rozjezdise?zajmy",
-        "sess": 1,
-        "engRate": 0.0,
         "conv": 0,
         "rev": 0
       }
