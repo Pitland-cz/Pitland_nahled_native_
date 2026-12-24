@@ -9,9 +9,9 @@
     "imp": 28084,
     "clk": 1223,
     "cost": 3744.44,
-    "orders": 40,
-    "orderVal": 120880,
-    "leads": 2
+    "orders": 66,
+    "orderVal": 195991,
+    "leads": 4
   },
   "campaigns": [
     {
@@ -20,8 +20,8 @@
       "imp": 5856,
       "clk": 549,
       "cost": 1780.95,
-      "orders": 6,
-      "orderVal": 17100,
+      "orders": 8,
+      "orderVal": 23700,
       "leads": 0
     },
     {
@@ -30,9 +30,9 @@
       "imp": 544,
       "clk": 393,
       "cost": 446.69,
-      "orders": 34,
-      "orderVal": 103780,
-      "leads": 2
+      "orders": 57,
+      "orderVal": 166891,
+      "leads": 4
     },
     {
       "n": "VS | Motorky/jízdy",
@@ -40,8 +40,8 @@
       "imp": 1078,
       "clk": 157,
       "cost": 1026.76,
-      "orders": 0,
-      "orderVal": 0,
+      "orders": 1,
+      "orderVal": 5400,
       "leads": 0
     },
     {
@@ -1033,97 +1033,118 @@
     }
   },
   "ga": {
-    "date": "2026-11-15",
+    "date": "2026-12-24",
     "window": "od startu kampaně (11. 6.)",
     "site": {
-      "sess": 132431,
-      "engRate": 43.7,
-      "conv": 1755,
-      "rev": 5344337
+      "sess": 196905,
+      "engRate": 40.8,
+      "conv": 3250,
+      "rev": 9707525
     },
     "campaign": {
-      "sess": 18929,
-      "engRate": 55.3,
-      "conv": 366,
-      "rev": 1078781
+      "sess": 24655,
+      "engRate": 57.4,
+      "conv": 719,
+      "rev": 2064876
     },
     "cre": [
       {
+        "n": "23965955950",
+        "sess": 7425,
+        "engRate": 74.3,
+        "conv": 438,
+        "rev": 1198404
+      },
+      {
         "n": "(organic)",
-        "sess": 4480,
+        "sess": 4483,
         "engRate": 70.7,
         "conv": 159,
         "rev": 498145
       },
       {
-        "n": "23965955950",
-        "sess": 3940,
-        "engRate": 73.7,
-        "conv": 149,
-        "rev": 409338
-      },
-      {
         "n": "26-08 [AI] Track Pack | 3 winners | purchase | 500/den",
-        "sess": 2660,
-        "engRate": 36.1,
-        "conv": 3,
-        "rev": 11890
+        "sess": 3129,
+        "engRate": 36.0,
+        "conv": 4,
+        "rev": 13840
       },
       {
         "n": "JNO_Priprava_autoskola | purchase | 500/den",
-        "sess": 2395,
-        "engRate": 30.2,
-        "conv": 1,
-        "rev": 3450
+        "sess": 2805,
+        "engRate": 30.1,
+        "conv": 2,
+        "rev": 4350
+      },
+      {
+        "n": "VS | Brand",
+        "sess": 982,
+        "engRate": 80.9,
+        "conv": 57,
+        "rev": 166891
+      },
+      {
+        "n": "24273944536",
+        "sess": 951,
+        "engRate": 50.3,
+        "conv": 7,
+        "rev": 19500
       },
       {
         "n": "24271696518",
-        "sess": 945,
+        "sess": 947,
         "engRate": 27.5,
         "conv": 0,
         "rev": 0
       },
       {
-        "n": "24273944536",
-        "sess": 875,
-        "engRate": 50.3,
-        "conv": 4,
-        "rev": 13650
-      },
-      {
-        "n": "VS | Brand",
-        "sess": 682,
-        "engRate": 80.9,
-        "conv": 34,
-        "rev": 103780
-      },
-      {
         "n": "VS | Moto",
-        "sess": 630,
-        "engRate": 72.7,
-        "conv": 6,
-        "rev": 17100
-      },
-      {
-        "n": "24268329116",
-        "sess": 468,
-        "engRate": 49.1,
-        "conv": 1,
-        "rev": 1950
+        "sess": 722,
+        "engRate": 73.4,
+        "conv": 8,
+        "rev": 23700
       },
       {
         "n": "24267440538",
-        "sess": 459,
-        "engRate": 48.8,
+        "sess": 657,
+        "engRate": 48.6,
         "conv": 2,
         "rev": 3608
       },
       {
+        "n": "24268329116",
+        "sess": 469,
+        "engRate": 49.3,
+        "conv": 1,
+        "rev": 1950
+      },
+      {
+        "n": "24585334003",
+        "sess": 347,
+        "engRate": 70.0,
+        "conv": 32,
+        "rev": 109768
+      },
+      {
+        "n": "VS | Motorky/jízdy",
+        "sess": 304,
+        "engRate": 88.8,
+        "conv": 1,
+        "rev": 5400
+      },
+      {
         "n": "(not set)",
-        "sess": 259,
-        "engRate": 47.1,
+        "sess": 264,
+        "engRate": 46.2,
         "conv": 6,
         "rev": 13920
+      },
+      {
+        "n": "24574228728",
+        "sess": 234,
+        "engRate": 50.0,
+        "conv": 1,
+        "rev": 3450
       },
       {
         "n": "24268329110",
@@ -1140,16 +1161,23 @@
         "rev": 0
       },
       {
-        "n": "VS | Motorky/jízdy",
-        "sess": 214,
-        "engRate": 88.3,
+        "n": "24273944542",
+        "sess": 200,
+        "engRate": 52.5,
         "conv": 0,
         "rev": 0
       },
       {
-        "n": "24273944542",
-        "sess": 199,
-        "engRate": 52.8,
+        "n": "24585334036",
+        "sess": 165,
+        "engRate": 38.8,
+        "conv": 0,
+        "rev": 0
+      },
+      {
+        "n": "24659975408",
+        "sess": 129,
+        "engRate": 40.3,
         "conv": 0,
         "rev": 0
       },
@@ -1182,16 +1210,16 @@
         "rev": 0
       },
       {
-        "n": "JNO_Priprava_autoskola+|+purchase+|+500/den",
-        "sess": 20,
-        "engRate": 50.0,
+        "n": "RTG | KR",
+        "sess": 30,
+        "engRate": 43.3,
         "conv": 0,
         "rev": 0
       },
       {
-        "n": "RTG | KR",
+        "n": "JNO_Priprava_autoskola+|+purchase+|+500/den",
         "sess": 20,
-        "engRate": 55.0,
+        "engRate": 50.0,
         "conv": 0,
         "rev": 0
       },
@@ -1203,6 +1231,27 @@
         "rev": 0
       },
       {
+        "n": "intent_test_12_2026",
+        "sess": 10,
+        "engRate": 0.0,
+        "conv": 0,
+        "rev": 0
+      },
+      {
+        "n": "03/24 Děti - Konverze",
+        "sess": 9,
+        "engRate": 0.0,
+        "conv": 0,
+        "rev": 0
+      },
+      {
+        "n": "26-08+[AI]+Track+Pack+|+3+winners+|+purchase+|+500/den",
+        "sess": 9,
+        "engRate": 44.4,
+        "conv": 0,
+        "rev": 0
+      },
+      {
         "n": "{{campaign.name}}",
         "sess": 7,
         "engRate": 71.4,
@@ -1210,23 +1259,23 @@
         "rev": 0
       },
       {
-        "n": "26-08+[AI]+Track+Pack+|+3+winners+|+purchase+|+500/den",
-        "sess": 5,
-        "engRate": 40.0,
+        "n": "prvni_zkusenost_video_obecne_lookalike",
+        "sess": 4,
+        "engRate": 50.0,
         "conv": 0,
         "rev": 0
       },
       {
-        "n": "03/24 Děti - Konverze",
-        "sess": 4,
+        "n": "JNO_Priprava_autoskola",
+        "sess": 2,
         "engRate": 0.0,
         "conv": 0,
         "rev": 0
       },
       {
-        "n": "prvni_zkusenost_video_obecne_lookalike",
-        "sess": 3,
-        "engRate": 33.3,
+        "n": "add_to_cart_video_edukacni_pz_lookalike_apex",
+        "sess": 2,
+        "engRate": 50.0,
         "conv": 0,
         "rev": 0
       },
@@ -1259,13 +1308,6 @@
         "rev": 0
       },
       {
-        "n": "add_to_cart_video_edukacni_pz_lookalike_apex",
-        "sess": 1,
-        "engRate": 0.0,
-        "conv": 0,
-        "rev": 0
-      },
-      {
         "n": "dg_remarketing_vanoce",
         "sess": 1,
         "engRate": 0.0,
@@ -1287,7 +1329,21 @@
         "rev": 0
       },
       {
+        "n": "prvni_zkusenost_video_zajmy",
+        "sess": 1,
+        "engRate": 0.0,
+        "conv": 0,
+        "rev": 0
+      },
+      {
         "n": "roadshow_rtg",
+        "sess": 1,
+        "engRate": 0.0,
+        "conv": 0,
+        "rev": 0
+      },
+      {
+        "n": "rozjezdise?zajmy",
         "sess": 1,
         "engRate": 0.0,
         "conv": 0,
